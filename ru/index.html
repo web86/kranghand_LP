@@ -305,10 +305,8 @@
     @media(min-width:821px){
       .hero{position:relative;isolation:isolate;overflow:hidden;grid-template-columns:46% 54%}
       .hero-img::before{
-        content:"";position:absolute;inset:0 auto 0 -1px;width:clamp(48px,7.4vw,118px);z-index:3;pointer-events:none;
-        background:var(--soft);
-        -webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20160%201000%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20fill%3D%22%23f5f3ee%22%20d%3D%22M0%200H151C123%20163%20103%20254%2076%20365S40%20577%2045%20702C49%20813%2074%20908%2090%201000H0Z%22%2F%3E%3C%2Fsvg%3E") left center / 100% 100% no-repeat;
-        mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20160%201000%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20fill%3D%22%23f5f3ee%22%20d%3D%22M0%200H151C123%20163%20103%20254%2076%20365S40%20577%2045%20702C49%20813%2074%20908%2090%201000H0Z%22%2F%3E%3C%2Fsvg%3E") left center / 100% 100% no-repeat;
+        content:"";position:absolute;inset:0 auto 0 -1px;width:clamp(58px,9vw,150px);z-index:3;pointer-events:none;
+        background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20160%201000%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20fill%3D%22%23f5f3ee%22%20d%3D%22M0%200%20H1%20V100%20C1%20260%2012%20365%2048%20515%20S108%20825%20128%201000%20H0%20Z%22%2F%3E%3Cpath%20fill%3D%22%23fff%22%20fill-opacity%3D%22.32%22%20d%3D%22M1%200%20H23%20V100%20C23%20260%2034%20365%2070%20515%20S130%20825%20150%201000%20H128%20C108%20825%2084%20665%2048%20515%20S1%20260%201%20100%20Z%22%2F%3E%3C%2Fsvg%3E") left center / 100% 100% no-repeat;
       }
     }
     .service,.service:hover{background:#fff}
@@ -319,7 +317,7 @@
     .quality-note-content p{font-size:16px;line-height:1.75}
     .materials-section{
       background-color:#f3efe7;
-      background-image:linear-gradient(to bottom,rgba(243,239,231,.14) 0%,rgba(243,239,231,.64) 29%,rgba(243,239,231,.94) 58%,#f3efe7 100%),url("https://images.pexels.com/photos/6583358/pexels-photo-6583358.jpeg?auto=compress&cs=tinysrgb&w=1800");
+      background-image:linear-gradient(to bottom,rgba(243,239,231,.14) 0%,rgba(243,239,231,.64) 29%,rgba(243,239,231,.94) 58%,#f3efe7 100%),url("https://images.pexels.com/photos/4968698/pexels-photo-4968698.jpeg?auto=compress&cs=tinysrgb&w=2000");
       background-position:center,center 44%;background-size:cover;background-repeat:no-repeat;padding-top:clamp(130px,17vw,240px);padding-bottom:94px;
     }
     .materials-section .wrap{position:relative;z-index:1;max-width:880px}
@@ -327,11 +325,6 @@
     .designer-block .portrait{width:min(330px,100%);height:auto;aspect-ratio:1/1;border-radius:50%;overflow:hidden;margin:0 auto;max-height:none;border:0;background:#171717}
     .designer-block .portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
     .designer-block figcaption{position:static;display:none}
-    .contact-info{
-      align-self:stretch;display:flex;flex-direction:column;justify-content:center;min-height:440px;color:#fff;
-      background:linear-gradient(150deg,rgba(16,16,16,.77),rgba(16,16,16,.87)),url("https://images.pexels.com/photos/7937304/pexels-photo-7937304.jpeg?auto=compress&cs=tinysrgb&w=1200") center/cover no-repeat;
-      padding:clamp(26px,4vw,54px);
-    }
     .contact-info h2,.contact-info p,.contact-info .cityline{color:#fff}
     .contact-info .eyebrow{color:#e4d6c2}
     .contact-info .cityline{border-top-color:#ffffff45}
@@ -366,6 +359,42 @@
       .materials-section .wrap p{font-size:16px}
       .designer-block .portrait{width:min(255px,72vw)}
     }
+
+    /* Refinement: framed finishing detail, legible material photo, full-bleed service area. */
+    .quality-note{gap:0;background:#f3efe7;border:1px solid #e0d8cb;align-items:stretch}
+    .quality-note-content{margin:20px;padding:clamp(22px,3vw,42px);border:1px solid #c8bcaa;border-left:3px solid #a39784;background:rgba(255,255,255,.40)}
+    .quality-note-media{min-height:320px}
+    .quality-note-media img{object-position:center 55%}
+    .materials-section{background-color:#f3efe7;background-image:
+      linear-gradient(to bottom,rgba(243,239,231,.04) 0%,rgba(243,239,231,.12) 24%,rgba(243,239,231,.75) 49%,rgba(243,239,231,.97) 65%,#f3efe7 100%),
+      url("https://images.pexels.com/photos/4968698/pexels-photo-4968698.jpeg?auto=compress&cs=tinysrgb&w=2000");
+      background-position:center,center 32%;background-size:cover;background-repeat:no-repeat;
+      padding-top:clamp(220px,23vw,350px);padding-bottom:92px}
+    .materials-section .wrap{max-width:880px}
+    .contact-dark .contact-grid{grid-template-columns:minmax(0,1fr);max-width:880px}
+    .contact-dark .contact-panel{width:100%}
+    .work-area{
+      position:relative;isolation:isolate;width:100%;min-height:480px;display:flex;align-items:center;
+      padding:96px 0;background:#34312c;
+      background-image:linear-gradient(90deg,rgba(19,18,17,.83) 0%,rgba(19,18,17,.73) 46%,rgba(19,18,17,.42) 100%),url("https://images.pexels.com/photos/35493881/pexels-photo-35493881.jpeg?auto=compress&cs=tinysrgb&w=2200");
+      background-size:cover;background-position:center,center 53%;background-repeat:no-repeat;color:#fff
+    }
+    .work-area .area-content{width:min(1240px,calc(100% - 72px));margin:auto}
+    .work-area .eyebrow{color:#e7d9c5}
+    .work-area h2{color:#fff;max-width:700px}
+    .work-area p{font-size:18px;line-height:1.75;color:#fff;max-width:640px}
+    .work-area .cityline{display:flex;align-items:flex-start;gap:10px;color:#f5eee4;max-width:720px;border-top:1px solid #ffffff66;padding-top:22px;margin-top:28px;font-size:15px;line-height:1.8}
+    .work-area .cityline svg{flex:none;margin-top:3px}
+    @media(max-width:820px){
+      .quality-note-content{margin:16px;padding:24px}
+      .quality-note-media{min-height:230px}
+      .materials-section{padding-top:200px;padding-bottom:70px;background-position:center,center 24%}
+      .work-area{min-height:390px;padding:70px 0;background-image:linear-gradient(90deg,rgba(19,18,17,.82),rgba(19,18,17,.62)),url("https://images.pexels.com/photos/35493881/pexels-photo-35493881.jpeg?auto=compress&cs=tinysrgb&w=2200")}
+      .work-area .area-content{width:calc(100% - 40px)}
+      .work-area p{font-size:16px}
+      .work-area .cityline{font-size:14px}
+    }
+    @media(max-width:540px){.materials-section{padding-top:165px}.quality-note-content{margin:12px;padding:20px}.work-area{min-height:360px;padding:60px 0}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Ремонт и отделка под ключ в Рандстаде","description":"Bouwexpert NL выполняет внутренние ремонтные работы от демонтажа и инженерных систем до финишной отделки. Мы берём на себя организацию работ, материалы и детали реализации. Вы передаёте нам ключи и возвращаетесь в готовый дом.","provider":{"@type":"Organization","name":"Bouwexpert NL"},"areaServed":{"@type":"Place","name":"Randstad, Nederland"},"serviceType":"Все внутренние работы в одних руках"}</script>
 </head>
@@ -383,7 +412,7 @@
 <li class="service"><span class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h18v18H3zM3 10h18M10 3v7M15 10v11"/></svg><span>СТЕНЫ И ПОТОЛКИ</span></span><div><h3>Стены и потолки</h3><ul><li>Штукатурные работы и устранение фактурной отделки потолков</li><li>Монтаж новых потолков</li><li>Молдинги и карнизы</li></ul></div></li>
 <li class="service"><span class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="13" height="7" rx="1"/><path d="M16 6h5v7h-9v4M10 17h4v5h-4z"/></svg><span>ОТДЕЛКА</span></span><div><h3>Финишная отделка</h3><ul><li>Покраска стен, потолков и дверей</li><li>Поклейка обоев</li><li>Установка плинтусов, в том числе скрытого монтажа</li></ul></div></li>
 <li class="service"><span class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21h16M7 21V3h10v18M13 12h1"/></svg><span>ПОЛЫ И ДВЕРИ</span></span><div><h3>Полы и двери</h3><ul><li>Укладка паркета, ламината, керамогранита и ПВХ-покрытий</li><li>Установка дверей</li></ul></div></li>
-<li class="service"><span class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18v3a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5v-3ZM5 12V6a3 3 0 0 1 6 0M6 20v2M18 20v2"/></svg><span>ВАННЫЕ И МЕБЕЛЬ</span></span><div><h3>Ванные и мебель</h3><ul><li>Дизайнерские ванные комнаты под ключ</li><li>Сборка мебели</li><li>Детали индивидуального проекта</li></ul></div></li></ul><div class="quality-note"><div class="quality-note-media"><img loading="lazy" decoding="async" src="https://images.pexels.com/photos/15535463/pexels-photo-15535463.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Иллюстрация чистовой отделки: ровные стены и аккуратные архитектурные детали"></div><div class="quality-note-content"><div class="eyebrow">КАЧЕСТВО ОТДЕЛКИ</div><p>Гарантируем высокий уровень финишной отделки. Красим потолки в любые цвета, включая чёрный. Тёмный потолок требует особенно тщательной подготовки поверхности и точного исполнения: на нём заметен каждый дефект.</p></div></div></div></section>
+<li class="service"><span class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18v3a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5v-3ZM5 12V6a3 3 0 0 1 6 0M6 20v2M18 20v2"/></svg><span>ВАННЫЕ И МЕБЕЛЬ</span></span><div><h3>Ванные и мебель</h3><ul><li>Дизайнерские ванные комнаты под ключ</li><li>Сборка мебели</li><li>Детали индивидуального проекта</li></ul></div></li></ul><div class="quality-note"><div class="quality-note-media"><img loading="lazy" decoding="async" src="https://images.pexels.com/photos/8146331/pexels-photo-8146331.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Иллюстрация чистовой отделки: ровные стены и аккуратные архитектурные детали"></div><div class="quality-note-content"><div class="eyebrow">КАЧЕСТВО ОТДЕЛКИ</div><p>Гарантируем высокий уровень финишной отделки. Красим потолки в любые цвета, включая чёрный. Тёмный потолок требует особенно тщательной подготовки поверхности и точного исполнения: на нём заметен каждый дефект.</p></div></div></div></section>
 <div class="sketch-divider" aria-hidden="true"><span></span><i></i><span></span></div>
 <section id="projecten"><div class="wrap"><div class="sectionhead"><div><div class="eyebrow">Проекты</div><h2>Наши проекты</h2></div></div><p class="project-intro">Покажем выполненные работы, детали отделки и процесс ремонта. Отдельно расскажем о реконструкции виллы в Хилверсуме, которая сейчас находится в работе.</p><article class="project-feature"><div class="project-blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 10h10V3M13 10v11M13 16h8"/></svg><p>Фотографии проектов Bouwexpert NL будут добавлены.</p></div><div class="project-feature-copy"><span class="eyebrow">В РАБОТЕ</span><h3>Реконструкция виллы в Хилверсуме</h3><p>Строительные работы, инженерные системы, материалы и отделка в одном масштабном проекте.</p><a class="line-link" href="#contact">Обсудить проект</a></div></article></div></section>
 <section class="materials-section behind-work" id="materialen"><div class="wrap"><div class="eyebrow">МАТЕРИАЛЫ И КОНСУЛЬТАЦИИ</div><h2>Материалы и помощь с выбором</h2><p>Мы обеспечим черновые и чистовые материалы, поможем заказать электрику, двери, полы, плитку и краску. Дизайнер Надя Крангханд, с которой мы сотрудничаем, поможет сделать правильный выбор: подобрать материалы и цвета, которые сочетаются между собой и подходят вашему дому. Посмотрите её <a href="https://www.kranghanddesign.com/" target="_blank" rel="noopener noreferrer">сайт ↗</a> и <a href="https://www.instagram.com/kranghand.design/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>.</p></div></section>
@@ -400,9 +429,10 @@
 <div class="field wide"><label for="contact-file">Фото или планировка (необязательно)</label><input id="contact-file" name="attachment[]" type="file" accept="image/*,.pdf" multiple></div>
 <div class="form-actions"><button type="submit" class="btn">Отправить заявку <span aria-hidden="true">↗</span></button></div>
 <p class="form-preview-note">Это прототип. Форма пока не отправляет данные.</p><div class="demo-notice" id="demo-form-notice" role="status" hidden>Заявка не отправлена: обработчик формы ещё не подключён.</div>
-</form></div><aside class="contact-info" id="werkgebied"><div class="eyebrow">РАБОТАЕМ В РАНДСТАДЕ</div><h2>Где мы работаем</h2><p>Bouwexpert NL работает в Рандстаде: в Амстердаме, Утрехте, Хилверсуме, Харлеме, Лейдене, Гааге, Роттердаме, Флардингене и ближайших окрестностях.</p><div class="cityline"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5.4-8 12-8 12S4 15.4 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> Амстердам · Утрехт · Хилверсум · Харлем · Лейден · Гаага · Роттердам · Флардинген</div></aside></div></section>
+</form></div></div></section>
+<section class="work-area" id="werkgebied"><div class="area-content"><div class="eyebrow">РАБОТАЕМ В РАНДСТАДЕ</div><h2>Где мы работаем</h2><p>Bouwexpert NL работает в Рандстаде: в Амстердаме, Утрехте, Хилверсуме, Харлеме, Лейдене, Гааге, Роттердаме, Флардингене и ближайших окрестностях.</p><div class="cityline"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5.4-8 12-8 12S4 15.4 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> Амстердам · Утрехт · Хилверсум · Харлем · Лейден · Гаага · Роттердам · Флардинген</div></div></section>
 </main>
-<footer><div class="wrap foot-grid"><div class="foot-col"><a class="brand" href="../" aria-label="Bouwexpert NL"><span class="brand-copy">BOUWEXPERT NL<small>РЕМОНТ И ОТДЕЛКА</small></span></a><p class="muted" style="margin-top:16px">Ремонт и отделка под ключ в Рандстаде</p></div><div class="foot-col"><h3>Навигация</h3><a href="#over-ons">О компании</a><a href="#diensten">Услуги</a><a href="#projecten">Проекты</a><a href="#werkwijze">Как мы работаем</a><a href="#samenwerking">Сотрудничество</a><a href="#vragen">Частые вопросы</a><a href="#contact">Контакты</a><a href="#werkgebied">География работ</a></div><div class="foot-col"><h3>Языки</h3><nav class="footer-lang" aria-label="Языки"><a href="../" lang="nl" hreflang="nl">Nederlands</a><a href="../en/" lang="en" hreflang="en">English</a><a href="../ru/" lang="ru" hreflang="ru" aria-current="page">Русский</a></nav></div></div><p class="wrap image-credits">Фотографии: портфолио Kranghand Design (первый экран); Pexels (иллюстрации отделки, материалов и ремонта).</p><div class="wrap subfooter"><span>© 2026 Bouwexpert NL · Все права защищены</span><span>Made by <a href="https://web86.site/" target="_blank" rel="noopener noreferrer">web86</a></span></div></footer>
+<footer><div class="wrap foot-grid"><div class="foot-col"><a class="brand" href="../" aria-label="Bouwexpert NL"><span class="brand-copy">BOUWEXPERT NL<small>РЕМОНТ И ОТДЕЛКА</small></span></a><p class="muted" style="margin-top:16px">Ремонт и отделка под ключ в Рандстаде</p></div><div class="foot-col"><h3>Навигация</h3><a href="#over-ons">О компании</a><a href="#diensten">Услуги</a><a href="#projecten">Проекты</a><a href="#werkwijze">Как мы работаем</a><a href="#samenwerking">Сотрудничество</a><a href="#vragen">Частые вопросы</a><a href="#contact">Контакты</a><a href="#werkgebied">География работ</a></div><div class="foot-col"><h3>Языки</h3><nav class="footer-lang" aria-label="Языки"><a href="../" lang="nl" hreflang="nl">Nederlands</a><a href="../en/" lang="en" hreflang="en">English</a><a href="../ru/" lang="ru" hreflang="ru" aria-current="page">Русский</a></nav></div></div><p class="wrap image-credits">Фотографии: портфолио Kranghand Design (первый экран); Pexels (иллюстрации чистовой отделки, образцов материалов и готового интерьера).</p><div class="wrap subfooter"><span>© 2026 Bouwexpert NL · Все права защищены</span><span>Made by <a href="https://web86.site/" target="_blank" rel="noopener noreferrer">web86</a></span></div></footer>
 <script>
     (() => {
       'use strict';
