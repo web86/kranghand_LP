@@ -283,15 +283,98 @@
 @media(max-width:1250px){.navlinks{gap:12px}.navlinks a{font-size:11px}}
 @media(max-width:1000px){.navlinks{display:none}.designer-block .split,.contact-grid{grid-template-columns:1fr}.designer-block .portrait{max-width:480px}.project-feature{grid-template-columns:1fr}.project-blank{min-height:220px}}
 @media(max-width:540px){.brand .brand-copy{font-size:13px}.brand .brand-copy small{display:none}.nav{gap:7px}.language-switch{gap:3px}.nav .btn{padding:8px;font-size:9px;letter-spacing:0;white-space:normal;max-width:112px}.hero-copy h1{font-size:clamp(36px,8vw,48px)}.hero-copy .lead{font-size:16px}.hero-img{min-height:320px;height:42vh}.service{min-height:0}.foot-grid{grid-template-columns:1fr}.about-note{padding:28px}.quality-note{padding:20px}.reference-credit{max-width:calc(100% - 135px);font-size:9px}}
+
+    /* December design refinement: readable controls, architectural hero edge and photography. */
+    .navlinks a{font-size:15px;line-height:1.4;font-weight:550}
+    .navlinks{gap:clamp(13px,1.3vw,24px)}
+    .btn,.hero-actions .btn,.nav .btn{font-size:14px;line-height:1.35;letter-spacing:.035em;padding:14px 20px}
+    .language-switch{font-size:13px;gap:5px}
+    .language-switch a{padding:8px 5px;line-height:1.35}
+    .line-link{font-size:14px}
+    .foot-col a,.footer-lang a{font-size:14px}
+    .mobile-menu{display:none;position:relative}
+    .mobile-menu summary{display:flex;align-items:center;gap:7px;font-size:14px;line-height:1.3;font-weight:600;cursor:pointer;padding:11px 12px;border:1px solid #d7d3cc}
+    .mobile-menu summary::after{content:none}
+    .mobile-menu summary svg{width:18px;height:18px}
+    .mobile-menu-panel{position:absolute;right:0;top:calc(100% + 8px);z-index:40;min-width:210px;max-width:85vw;background:white;padding:10px 16px;box-shadow:0 9px 28px #24242422;border:1px solid #e1ded8}
+    .mobile-menu-panel a{display:block;padding:11px 0;font-size:15px;text-decoration:none;white-space:normal}
+    .mobile-menu-panel a+a{border-top:1px solid #e8e5df}
+    .hero-copy{position:relative;z-index:2;min-width:0}
+    .hero-img{min-width:0}
+    .hero-actions .btn{white-space:normal;text-align:center;min-height:46px}
+    @media(min-width:821px){
+      .hero{position:relative;isolation:isolate;overflow:hidden;grid-template-columns:46% 54%}
+      .hero-img::before{
+        content:"";position:absolute;inset:0 auto 0 -1px;width:clamp(48px,7.4vw,118px);z-index:3;pointer-events:none;
+        background:var(--soft);
+        -webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20160%201000%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20fill%3D%22%23f5f3ee%22%20d%3D%22M0%200H151C123%20163%20103%20254%2076%20365S40%20577%2045%20702C49%20813%2074%20908%2090%201000H0Z%22%2F%3E%3C%2Fsvg%3E") left center / 100% 100% no-repeat;
+        mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20160%201000%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20fill%3D%22%23f5f3ee%22%20d%3D%22M0%200H151C123%20163%20103%20254%2076%20365S40%20577%2045%20702C49%20813%2074%20908%2090%201000H0Z%22%2F%3E%3C%2Fsvg%3E") left center / 100% 100% no-repeat;
+      }
+    }
+    .service,.service:hover{background:#fff}
+    .quality-note{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:stretch;padding:0;border-left:0;overflow:hidden;background:#f3efe7;min-height:290px}
+    .quality-note-media{position:relative;min-height:290px;background:#ded8ce;overflow:hidden}
+    .quality-note-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+    .quality-note-content{display:flex;flex-direction:column;justify-content:center;gap:16px;padding:clamp(26px,4vw,54px)}
+    .quality-note-content p{font-size:16px;line-height:1.75}
+    .materials-section{
+      background-color:#f3efe7;
+      background-image:linear-gradient(to bottom,rgba(243,239,231,.14) 0%,rgba(243,239,231,.64) 29%,rgba(243,239,231,.94) 58%,#f3efe7 100%),url("https://images.pexels.com/photos/6583358/pexels-photo-6583358.jpeg?auto=compress&cs=tinysrgb&w=1800");
+      background-position:center,center 44%;background-size:cover;background-repeat:no-repeat;padding-top:clamp(130px,17vw,240px);padding-bottom:94px;
+    }
+    .materials-section .wrap{position:relative;z-index:1;max-width:880px}
+    .materials-section .wrap p{font-size:17px;line-height:1.75}
+    .designer-block .portrait{width:min(330px,100%);height:auto;aspect-ratio:1/1;border-radius:50%;overflow:hidden;margin:0 auto;max-height:none;border:0;background:#171717}
+    .designer-block .portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+    .designer-block figcaption{position:static;display:none}
+    .contact-info{
+      align-self:stretch;display:flex;flex-direction:column;justify-content:center;min-height:440px;color:#fff;
+      background:linear-gradient(150deg,rgba(16,16,16,.77),rgba(16,16,16,.87)),url("https://images.pexels.com/photos/7937304/pexels-photo-7937304.jpeg?auto=compress&cs=tinysrgb&w=1200") center/cover no-repeat;
+      padding:clamp(26px,4vw,54px);
+    }
+    .contact-info h2,.contact-info p,.contact-info .cityline{color:#fff}
+    .contact-info .eyebrow{color:#e4d6c2}
+    .contact-info .cityline{border-top-color:#ffffff45}
+    .image-credits{font-size:11px;color:#aaa;max-width:100%;margin:22px auto 0;padding:0 0 4px;line-height:1.5}
+    @media(min-width:1101px) and (max-height:820px){
+      .hero-actions{gap:10px;margin-top:17px}
+      .hero-actions .btn{font-size:14px;padding:12px 15px}
+    }
+    @media(max-width:1240px){
+      .navlinks{display:none}
+      .mobile-menu{display:block}
+      .nav{gap:15px}
+    }
+    @media(max-width:820px){
+      .quality-note{grid-template-columns:1fr}
+      .quality-note-media{min-height:270px;aspect-ratio:16/10}
+      .materials-section{padding-top:140px;padding-bottom:70px}
+      .designer-block .portrait{width:min(300px,70vw)}
+      .contact-info{min-height:330px}
+    }
+    @media(max-width:600px){
+      header{height:auto}
+      html{scroll-padding-top:130px}
+      .nav{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 12px;padding:12px 0}
+      .nav .brand{grid-column:1;grid-row:1}
+      .nav .language-switch{grid-column:2;grid-row:1;justify-self:end}
+      .nav .mobile-menu{grid-column:1;grid-row:2;justify-self:start}
+      .nav>.btn{grid-column:2;grid-row:2;max-width:none;font-size:14px;padding:11px 14px;white-space:normal;text-align:center}
+      .mobile-menu-panel{left:0;right:auto}
+      .hero-actions .btn{font-size:14px}
+      .quality-note-media{min-height:210px}
+      .materials-section .wrap p{font-size:16px}
+      .designer-block .portrait{width:min(255px,72vw)}
+    }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Renovatie en hoogwaardige afwerking in de Randstad","description":"Bouwexpert NL verzorgt complete binnenrenovaties: van sloopwerk en technische installaties tot de laatste afwerking. Wij stemmen de werkzaamheden, materialen en details op elkaar af. U geeft ons de sleutels en komt terug in een woning die klaar is om in te leven.","provider":{"@type":"Organization","name":"Bouwexpert NL"},"areaServed":{"@type":"Place","name":"Randstad, Nederland"},"serviceType":"Alle werkzaamheden voor uw binnenrenovatie"}</script>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="./" aria-label="Bouwexpert NL"><span class="brand-copy">BOUWEXPERT NL<small>RENOVATIE &amp; AFWERKING</small></span></a><nav class="navlinks" aria-label="Navigatie"><a href="#diensten">Diensten</a><a href="#projecten">Projecten</a><a href="#werkwijze">Werkwijze</a><a href="#samenwerking">Samenwerking</a></nav><nav class="language-switch" aria-label="Talen"><a href="./" lang="nl" hreflang="nl" aria-current="page">NL</a><a href="./en/" lang="en" hreflang="en">EN</a><a href="./ru/" lang="ru" hreflang="ru">RU</a></nav><a class="btn" href="#contact">Bespreek uw project <span aria-hidden="true">↗</span></a></div></header>
+<header><div class="wrap nav"><a class="brand" href="./" aria-label="Bouwexpert NL"><span class="brand-copy">BOUWEXPERT NL<small>RENOVATIE &amp; AFWERKING</small></span></a><nav class="navlinks" aria-label="Navigatie"><a href="#diensten">Diensten</a><a href="#projecten">Projecten</a><a href="#werkwijze">Werkwijze</a><a href="#samenwerking">Samenwerking</a></nav><details class="mobile-menu"><summary aria-label="Navigatie openen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Menu</summary><nav class="mobile-menu-panel"><a href="#diensten">Diensten</a><a href="#projecten">Projecten</a><a href="#werkwijze">Werkwijze</a><a href="#samenwerking">Samenwerking</a></nav></details><nav class="language-switch" aria-label="Talen"><a href="./" lang="nl" hreflang="nl" aria-current="page">NL</a><a href="./en/" lang="en" hreflang="en">EN</a><a href="./ru/" lang="ru" hreflang="ru">RU</a></nav><a class="btn" href="#contact">Bespreek uw project <span aria-hidden="true">↗</span></a></div></header>
 <main>
 <section class="hero" aria-labelledby="hero-title" style="padding:0">
 <div class="hero-copy"><div class="eyebrow">RENOVATIE · RANDSTAD</div><h1 id="hero-title">Renovatie en hoogwaardige afwerking in de Randstad</h1><p class="lead">Bouwexpert NL verzorgt complete binnenrenovaties: van sloopwerk en technische installaties tot de laatste afwerking. Wij stemmen de werkzaamheden, materialen en details op elkaar af. U geeft ons de sleutels en komt terug in een woning die klaar is om in te leven.</p><div class="hero-actions"><a class="btn" href="#contact">Bespreek uw project <span aria-hidden="true">↗</span></a><a class="btn btn-ghost" href="#projecten">Bekijk projecten</a></div></div>
-<div class="hero-img" id="project-slider" aria-label="Referentiebeelden uit het portfolio van Kranghand Design · geen bevestigde projecten van Bouwexpert NL"><div class="hero-slider"><div class="hero-slide active" aria-hidden="false"><img src="https://kranghanddesign.com/assets/images/projects/41/41-river-garden-leiden-1vpbj9.jpg" alt="Referentiebeelden uit het portfolio van Kranghand Design · geen bevestigde projecten van Bouwexpert NL" fetchpriority="high"></div><div class="hero-slide" aria-hidden="true"><img src="https://kranghanddesign.com/assets/images/projects/64/64-a-hotel-chic-and-welness-villa-blended-with-nature-1xorsm.jpeg" alt="Referentiebeelden uit het portfolio van Kranghand Design · geen bevestigde projecten van Bouwexpert NL"></div><div class="hero-slide" aria-hidden="true"><img src="https://kranghanddesign.com/assets/images/projects/54/54-maisonette-with-roof-terrace-scheveningen-mayb68.jpg" alt="Referentiebeelden uit het portfolio van Kranghand Design · geen bevestigde projecten van Bouwexpert NL"></div></div><span class="reference-credit">Referentiebeelden uit het portfolio van Kranghand Design · geen bevestigde projecten van Bouwexpert NL</span><span class="slider-status" aria-live="off"><span id="slide-current">01</span> / 03</span><div class="slider-controls"><button id="slider-prev" type="button" aria-label="Vorig referentiebeeld"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 5-7 7 7 7"/></svg></button><button id="slider-next" type="button" aria-label="Volgend referentiebeeld"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 5 7 7-7 7"/></svg></button></div></div>
+<div class="hero-img" id="project-slider" aria-label="Referentiebeelden uit het portfolio van Kranghand Design · geen bevestigde projecten van Bouwexpert NL"><div class="hero-slider"><div class="hero-slide active" aria-hidden="false"><img src="https://kranghanddesign.com/assets/images/projects/41/41-river-garden-leiden-1vpbj9.jpg" alt="Referentiebeelden uit het portfolio van Kranghand Design · geen bevestigde projecten van Bouwexpert NL" fetchpriority="high"></div><div class="hero-slide" aria-hidden="true"><img src="https://kranghanddesign.com/assets/images/projects/64/64-a-hotel-chic-and-welness-villa-blended-with-nature-1xorsm.jpeg" alt="Referentiebeelden uit het portfolio van Kranghand Design · geen bevestigde projecten van Bouwexpert NL"></div><div class="hero-slide" aria-hidden="true"><img src="https://kranghanddesign.com/assets/images/projects/54/54-maisonette-with-roof-terrace-scheveningen-mayb68.jpg" alt="Referentiebeelden uit het portfolio van Kranghand Design · geen bevestigde projecten van Bouwexpert NL"></div></div><span class="slider-status" aria-live="off"><span id="slide-current">01</span> / 03</span><div class="slider-controls"><button id="slider-prev" type="button" aria-label="Vorig referentiebeeld"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 5-7 7 7 7"/></svg></button><button id="slider-next" type="button" aria-label="Volgend referentiebeeld"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 5 7 7-7 7"/></svg></button></div></div>
 </section>
 <div class="facts"><div class="wrap fact-inner"><div class="fact"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m7 12 3 3 7-7"/></svg></span><span>Renovatie van voorbereiding tot oplevering</span></div><div class="fact"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 16l9 5 9-5"/></svg></span><span>Hoogwaardig afwerkingsniveau</span></div><div class="fact"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 10h10V3M13 10v11M13 16h8"/></svg></span><span>Projecten van uiteenlopende omvang en complexiteit</span></div></div></div>
 <section class="statement" id="over-ons"><div class="wrap split"><div class="text"><div class="eyebrow">Over ons</div><h2>Van designbadkamer tot villarenovatie</h2><p>Wij renoveren afzonderlijke ruimtes en complete woningen. Onze villarenovatie in Hilversum laat zien hoe wij bij een omvangrijk project bouwkundige werkzaamheden, installaties, materialen en afwerking op elkaar afstemmen.</p><a class="line-link" href="#projecten">Bekijk projecten</a></div><aside class="about-note"><div class="eyebrow">KWALITEIT VAN AFWERKING</div><h3>Afwerking tot in detail</h3><p>De kwaliteit van een renovatie zit voor ons in de details: strakke oppervlakken, nette aansluitingen en zorgvuldige uitvoering.</p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 10h10V3M13 10v11M13 16h8"/></svg></aside></div></section>
@@ -300,7 +383,7 @@
 <li class="service"><span class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h18v18H3zM3 10h18M10 3v7M15 10v11"/></svg><span>WANDEN &amp; PLAFONDS</span></span><div><h3>Wanden en plafonds</h3><ul><li>Stucwerk en het glad maken van plafonds met structuurafwerking</li><li>Montage van nieuwe plafonds</li><li>Sierlijsten en kroonlijsten</li></ul></div></li>
 <li class="service"><span class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="13" height="7" rx="1"/><path d="M16 6h5v7h-9v4M10 17h4v5h-4z"/></svg><span>AFWERKING</span></span><div><h3>Afwerking</h3><ul><li>Schilderwerk van wanden, plafonds en deuren</li><li>Behangen</li><li>Plinten, ook met verborgen montage</li></ul></div></li>
 <li class="service"><span class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21h16M7 21V3h10v18M13 12h1"/></svg><span>VLOEREN &amp; DEUREN</span></span><div><h3>Vloeren en deuren</h3><ul><li>Parket, laminaat, keramische tegels en pvc-vloeren</li><li>Het plaatsen van deuren</li></ul></div></li>
-<li class="service"><span class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18v3a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5v-3ZM5 12V6a3 3 0 0 1 6 0M6 20v2M18 20v2"/></svg><span>BADKAMERS &amp; MEUBELS</span></span><div><h3>Badkamers en meubels</h3><ul><li>Designbadkamers van begin tot eind</li><li>Meubelmontage</li><li>Zorgvuldig uitgevoerde maatwerkdetails</li></ul></div></li></ul><div class="quality-note"><div class="eyebrow">KWALITEIT VAN AFWERKING</div><p>Wij staan garant voor een hoogwaardig afwerkingsniveau. Ook plafonds in donkere kleuren, waaronder zwart, behoren tot de mogelijkheden. Daarbij vragen de voorbereiding van de ondergrond en het schilderwerk extra precisie: iedere oneffenheid valt sneller op.</p></div></div></section>
+<li class="service"><span class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18v3a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5v-3ZM5 12V6a3 3 0 0 1 6 0M6 20v2M18 20v2"/></svg><span>BADKAMERS &amp; MEUBELS</span></span><div><h3>Badkamers en meubels</h3><ul><li>Designbadkamers van begin tot eind</li><li>Meubelmontage</li><li>Zorgvuldig uitgevoerde maatwerkdetails</li></ul></div></li></ul><div class="quality-note"><div class="quality-note-media"><img loading="lazy" decoding="async" src="https://images.pexels.com/photos/15535463/pexels-photo-15535463.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Illustratieve foto van een afgewerkt interieur met strakke wanden en nauwkeurige details"></div><div class="quality-note-content"><div class="eyebrow">KWALITEIT VAN AFWERKING</div><p>Wij staan garant voor een hoogwaardig afwerkingsniveau. Ook plafonds in donkere kleuren, waaronder zwart, behoren tot de mogelijkheden. Daarbij vragen de voorbereiding van de ondergrond en het schilderwerk extra precisie: iedere oneffenheid valt sneller op.</p></div></div></div></section>
 <div class="sketch-divider" aria-hidden="true"><span></span><i></i><span></span></div>
 <section id="projecten"><div class="wrap"><div class="sectionhead"><div><div class="eyebrow">Projecten</div><h2>Onze projecten</h2></div></div><p class="project-intro">Bekijk gerealiseerde renovaties, afwerkingsdetails en werk in uitvoering. We delen ook de voortgang van de villarenovatie in Hilversum.</p><article class="project-feature"><div class="project-blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 10h10V3M13 10v11M13 16h8"/></svg><p>Projectfoto’s van Bouwexpert NL worden nog toegevoegd.</p></div><div class="project-feature-copy"><span class="eyebrow">IN UITVOERING</span><h3>Villarenovatie in Hilversum</h3><p>Bouwkundige werkzaamheden, installaties, materialen en afwerking in één omvangrijk renovatieproject.</p><a class="line-link" href="#contact">Bespreek uw project</a></div></article></div></section>
 <section class="materials-section behind-work" id="materialen"><div class="wrap"><div class="eyebrow">MATERIALEN &amp; ADVIES</div><h2>Materialen en hulp bij het kiezen</h2><p>Wij kunnen zowel bouwmaterialen als afwerkingsmaterialen verzorgen en helpen bij het bestellen van elektra, deuren, vloeren, tegels en verf. Ontwerper Nadia Kranghand, met wie wij samenwerken, helpt u bij het kiezen van materialen en kleuren die bij elkaar én bij uw woning passen. Bekijk haar <a href="https://www.kranghanddesign.com/" target="_blank" rel="noopener noreferrer">website ↗</a> en <a href="https://www.instagram.com/kranghand.design/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>.</p></div></section>
@@ -319,7 +402,7 @@
 <p class="form-preview-note">Dit is een prototype. Het formulier verstuurt nog geen gegevens.</p><div class="demo-notice" id="demo-form-notice" role="status" hidden>Uw aanvraag is niet verzonden: de formulierverwerking wordt nog aangesloten.</div>
 </form></div><aside class="contact-info" id="werkgebied"><div class="eyebrow">ACTIEF IN DE RANDSTAD</div><h2>Waar wij werken</h2><p>Bouwexpert NL werkt in de Randstad, onder meer in Amsterdam, Utrecht, Hilversum, Haarlem, Leiden, Den Haag, Rotterdam en Vlaardingen, en in de omliggende plaatsen.</p><div class="cityline"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5.4-8 12-8 12S4 15.4 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> Amsterdam · Utrecht · Hilversum · Haarlem · Leiden · Den Haag · Rotterdam · Vlaardingen</div></aside></div></section>
 </main>
-<footer><div class="wrap foot-grid"><div class="foot-col"><a class="brand" href="./" aria-label="Bouwexpert NL"><span class="brand-copy">BOUWEXPERT NL<small>RENOVATIE &amp; AFWERKING</small></span></a><p class="muted" style="margin-top:16px">Renovatie en hoogwaardige afwerking in de Randstad</p></div><div class="foot-col"><h3>Navigatie</h3><a href="#over-ons">Over ons</a><a href="#diensten">Diensten</a><a href="#projecten">Projecten</a><a href="#werkwijze">Werkwijze</a><a href="#samenwerking">Samenwerking</a><a href="#vragen">Veelgestelde vragen</a><a href="#contact">Contact</a><a href="#werkgebied">Werkgebied</a></div><div class="foot-col"><h3>Talen</h3><nav class="footer-lang" aria-label="Talen"><a href="./" lang="nl" hreflang="nl" aria-current="page">Nederlands</a><a href="./en/" lang="en" hreflang="en">English</a><a href="./ru/" lang="ru" hreflang="ru">Русский</a></nav></div></div><div class="wrap subfooter"><span>© 2026 Bouwexpert NL · Alle rechten voorbehouden</span><span>Made by <a href="https://web86.site/" target="_blank" rel="noopener noreferrer">web86</a></span></div></footer>
+<footer><div class="wrap foot-grid"><div class="foot-col"><a class="brand" href="./" aria-label="Bouwexpert NL"><span class="brand-copy">BOUWEXPERT NL<small>RENOVATIE &amp; AFWERKING</small></span></a><p class="muted" style="margin-top:16px">Renovatie en hoogwaardige afwerking in de Randstad</p></div><div class="foot-col"><h3>Navigatie</h3><a href="#over-ons">Over ons</a><a href="#diensten">Diensten</a><a href="#projecten">Projecten</a><a href="#werkwijze">Werkwijze</a><a href="#samenwerking">Samenwerking</a><a href="#vragen">Veelgestelde vragen</a><a href="#contact">Contact</a><a href="#werkgebied">Werkgebied</a></div><div class="foot-col"><h3>Talen</h3><nav class="footer-lang" aria-label="Talen"><a href="./" lang="nl" hreflang="nl" aria-current="page">Nederlands</a><a href="./en/" lang="en" hreflang="en">English</a><a href="./ru/" lang="ru" hreflang="ru">Русский</a></nav></div></div><p class="wrap image-credits">Fotografie: portfolio Kranghand Design (eerste scherm); Pexels (illustratieve foto’s van afwerking, materialen en renovatie).</p><div class="wrap subfooter"><span>© 2026 Bouwexpert NL · Alle rechten voorbehouden</span><span>Made by <a href="https://web86.site/" target="_blank" rel="noopener noreferrer">web86</a></span></div></footer>
 <script>
     (() => {
       'use strict';
@@ -358,6 +441,7 @@
       });
       document.addEventListener('visibilitychange', () => document.hidden ? stopSlider() : startSlider());
       startSlider();
+      document.querySelectorAll('.mobile-menu-panel a').forEach(link => link.addEventListener('click', () => { const menu = link.closest('details'); if (menu) menu.open = false; }));
 
       // Native range input handles dragging, touch, keyboard and screen readers.
       document.querySelectorAll('.comparison').forEach(comparison => {
