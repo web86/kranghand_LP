@@ -551,10 +551,29 @@
 
     /* Standalone service-area section and wide enquiry form. */
     .service-area-section{
+      position:relative;
+      isolation:isolate;
+      overflow:hidden;
       padding:clamp(52px,6vw,88px) 0;
-      background:linear-gradient(140deg,#171717,#202020);
+      background:
+        radial-gradient(ellipse at 50% 100%,rgba(214,183,126,.15) 0%,rgba(214,183,126,.075) 28%,transparent 72%),
+        linear-gradient(140deg,#171717,#202020);
       color:#f5f3ee;
     }
+    .service-area-section::before{
+      content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+      background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22180%22%20height%3D%22180%22%3E%3Cfilter%20id%3D%22grain%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%22.82%22%20numOctaves%3D%223%22%20stitchTiles%3D%22stitch%22%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%22180%22%20height%3D%22180%22%20filter%3D%22url(%23grain)%22%20opacity%3D%22.65%22%2F%3E%3C%2Fsvg%3E") repeat;
+      background-size:180px 180px;
+      opacity:.22;mix-blend-mode:soft-light;
+    }
+    .service-area-section::after{
+      content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+      background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201440%20640%22%20fill%3D%22none%22%20preserveAspectRatio%3D%22xMidYMax%20slice%22%3E%3Cg%20stroke%3D%22%23cbb99a%22%20stroke-width%3D%221%22%3E%3Cellipse%20cx%3D%22720%22%20cy%3D%22690%22%20rx%3D%22780%22%20ry%3D%22520%22%2F%3E%3Cellipse%20cx%3D%22720%22%20cy%3D%22690%22%20rx%3D%22580%22%20ry%3D%22520%22%2F%3E%3Cellipse%20cx%3D%22720%22%20cy%3D%22690%22%20rx%3D%22340%22%20ry%3D%22520%22%2F%3E%3Cellipse%20cx%3D%22720%22%20cy%3D%22690%22%20rx%3D%22120%22%20ry%3D%22520%22%2F%3E%3Cpath%20d%3D%22M-80%20370%20Q720%2095%201520%20370%20M-80%20465%20Q720%20240%201520%20465%20M-80%20555%20Q720%20430%201520%20555%20M-80%20635%20Q720%20580%201520%20635%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") center bottom/cover no-repeat;
+      opacity:.085;
+      -webkit-mask-image:linear-gradient(to bottom,transparent,rgba(0,0,0,.35) 30%,#000 100%);
+      mask-image:linear-gradient(to bottom,transparent,rgba(0,0,0,.35) 30%,#000 100%);
+    }
+    .service-area-section .service-area-grid{position:relative;z-index:1}
     .service-area-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);align-items:center;gap:clamp(32px,6vw,96px)}
     .service-area-section .service-area-map{width:100%;max-width:580px;margin:0 auto;padding:0;border:0;background:transparent;min-width:0}
     .service-area-copy{min-width:0;max-width:540px}
