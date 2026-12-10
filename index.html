@@ -613,6 +613,71 @@
       .contact-dark .contact-form{grid-template-columns:minmax(0,1fr)}
       .contact-dark .contact-form .form-actions .btn{width:100%}
     }
+
+    /* Hilversum project: approved editorial layout, local WebP images and full-screen dialogs. */
+    #projecten .project-feature{min-height:440px}
+    #projecten .project-feature-media{min-height:420px}
+    #projecten .project-feature-media img{object-position:50% 68%}
+    #projecten .project-feature-copy p{color:#514d46}
+    #projecten .project-feature-copy .btn{margin-top:8px;padding:13px 24px;gap:18px;letter-spacing:normal}
+    .project-dialog,.project-lightbox{position:fixed;inset:0;box-sizing:border-box;border:0;padding:0;margin:0;width:100%;height:100%;height:100dvh;max-width:none;max-height:none}
+    .project-dialog:not([open]),.project-lightbox:not([open]){display:none}
+    .project-dialog{color:var(--ink);background:var(--soft);overflow:auto;overscroll-behavior:contain}
+    .project-dialog[open]{animation:project-appear .25s ease-out}
+    .project-dialog::backdrop{background:#2229}
+    @keyframes project-appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+    .project-dialog-bar{position:sticky;top:0;z-index:4;height:74px;background:#f5f3eef5;border-bottom:1px solid #d9d4cb;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 clamp(18px,3.5vw,60px);backdrop-filter:blur(8px)}
+    .project-dialog-brand{font-size:14px;font-weight:700;letter-spacing:.12em}
+    .project-close{display:grid;place-items:center;width:44px;height:44px;flex:none;padding:0;line-height:1;border:1px solid #bdb5a7;background:transparent;font:29px/1 Arial,sans-serif;color:#222;cursor:pointer}
+    .project-close:hover{background:#e7e2d9}
+    .project-dialog-layout{width:min(1500px,calc(100% - 96px));margin:0 auto;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,4.5vw,80px);padding:48px 0 72px;align-items:start}
+    .project-story{min-width:0}
+    .project-story .eyebrow{display:block;margin-bottom:14px;color:#786b58}
+    .project-story h2{font:400 clamp(30px,3.2vw,52px)/1.13 Georgia,serif;letter-spacing:-.025em;margin:0 0 18px;max-width:none}
+    .project-story-facts{display:flex;gap:24px;margin:28px 0;padding:16px 0;border-block:1px solid #d5cec2}
+    .project-story-fact{display:grid;gap:2px}
+    .project-story-fact+.project-story-fact{border-left:1px solid #d5cec2;padding-left:24px}
+    .project-story-fact strong{font:400 29px/1.2 Georgia,serif}
+    .project-story-fact small{font-size:10px;font-weight:700;color:#786b58;letter-spacing:.1em}
+    .project-story p{font-size:clamp(15px,1.15vw,18px);line-height:1.75;color:#45433e;margin:0 0 18px}
+    .project-story p:first-of-type{color:#222;font-weight:500}
+    .project-story a{color:inherit;text-decoration:underline;text-underline-offset:4px}
+    .project-gallery{min-width:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;align-content:start}
+    .project-photo{display:block;position:relative;overflow:hidden;padding:0;border:0;background:#ded8cc;min-width:0;min-height:0;line-height:0;cursor:zoom-in}
+    .project-photo img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s}
+    .project-photo:hover img{transform:scale(1.025)}
+    .project-photo::after{content:'↗';position:absolute;right:10px;bottom:10px;font:17px/30px Arial,sans-serif;width:30px;height:30px;text-align:center;color:#fff;background:#17171788;opacity:.8;pointer-events:none}
+    .project-photo:nth-child(1){grid-column:1/4;grid-row:1/3}
+    .project-photo:nth-child(1) img{object-position:50% 65%}
+    .project-photo:nth-child(2){grid-column:4/7;aspect-ratio:4/3}
+    .project-photo:nth-child(3){grid-column:4/7;aspect-ratio:4/4.3}
+    .project-photo:nth-child(n+4){grid-column:span 2;aspect-ratio:3/4}
+    .project-lightbox{background:#151515f5;color:white;overflow:hidden;overscroll-behavior:contain}
+    .project-lightbox[open]{display:grid;place-items:center}
+    .project-lightbox img{display:block;width:auto;height:auto;max-width:92vw;max-height:88dvh;object-fit:contain}
+    .project-lightbox .project-close{position:absolute;z-index:2;right:18px;top:18px;color:white;border-color:#ffffff66;background:#333}
+    .project-lightbox::backdrop{background:#000}
+    .project-dialog button:focus-visible,.project-dialog a:focus-visible,.project-lightbox button:focus-visible{outline:2px solid #8b8274;outline-offset:3px}
+    html.project-open,html.project-open body{overflow:hidden}
+    @media(max-width:1000px){#projecten .project-feature-media{min-height:0;aspect-ratio:16/10}}
+    @media(max-width:900px){
+      .project-dialog-layout{width:calc(100% - 48px);grid-template-columns:1fr;gap:26px;padding-top:30px}
+      .project-story,.project-gallery{max-width:720px}
+    }
+    @media(max-width:600px){
+      #projecten .project-feature-media{aspect-ratio:4/3}
+      #projecten .project-feature-copy{padding:24px}
+      #projecten .project-feature-copy h3{font-size:30px}
+      .project-dialog-bar{height:64px}
+      .project-dialog-brand{font-size:12px}
+      .project-dialog-layout{width:calc(100% - 36px);padding-top:24px;gap:16px}
+      .project-story h2{font-size:34px}
+      .project-gallery{gap:6px}
+      .project-photo::after{font-size:14px;line-height:24px;width:24px;height:24px;right:6px;bottom:6px}
+      .project-story-facts{margin:20px 0}
+      .project-story p{font-size:16px}
+    }
+    @media(prefers-reduced-motion:reduce){.project-dialog[open],.project-photo img{animation:none;transition:none}}
 </style>
 <script type="application/ld+json">
 {
@@ -921,7 +986,17 @@
 <li class="service"><span class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21h16M7 21V3h10v18M13 12h1"/></svg><span>VLOEREN &amp; DEUREN</span></span><div><h3>Vloeren en deuren</h3><ul><li>Parket, laminaat, keramische tegels en pvc-vloeren</li><li>Het plaatsen van deuren</li></ul></div></li>
 <li class="service"><span class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18v3a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5v-3ZM5 12V6a3 3 0 0 1 6 0M6 20v2M18 20v2"/></svg><span>BADKAMERS &amp; MEUBELS</span></span><div><h3>Badkamers en meubels</h3><ul><li>Designbadkamers van begin tot eind</li><li>Meubelmontage</li><li>Zorgvuldig uitgevoerde maatwerkdetails</li></ul></div></li></ul><div class="quality-note quality-note--dark"><div class="quality-note-media"><img loading="lazy" decoding="async" src="assets/images/finishing-quality-black-wall.webp" alt="Illustratief interieur met zwarte wanden, een zwart plafond en een houten vloer" width="650" height="410"></div><div class="quality-note-content"><div class="eyebrow">KWALITEIT VAN AFWERKING</div><p>Wij staan garant voor een hoogwaardig afwerkingsniveau. Ook plafonds in donkere kleuren, waaronder zwart, behoren tot de mogelijkheden. Daarbij vragen de voorbereiding van de ondergrond en het schilderwerk extra precisie: iedere oneffenheid valt sneller op.</p></div></div></div></section>
 <div class="sketch-divider" aria-hidden="true"><span></span><i></i><span></span></div>
-<section id="projecten"><div class="wrap"><div class="sectionhead"><div><div class="eyebrow">Projecten</div><h2>Onze projecten</h2></div></div><p class="project-intro">Bekijk gerealiseerde renovaties, afwerkingsdetails en werk in uitvoering. We delen ook de voortgang van de villarenovatie in Hilversum.</p><article class="project-feature"><div class="project-feature-media"><img loading="lazy" decoding="async" src="https://images.pexels.com/photos/28184693/pexels-photo-28184693/free-photo-of-a-room-with-a-window-and-a-door-that-is-being-renovated.jpeg?auto=compress&amp;dpr=1&amp;h=750&amp;w=1260" alt="Ruime woning tijdens renovatiewerkzaamheden, met grote ramen en bouwmaterialen"></div><div class="project-feature-copy"><span class="eyebrow">IN UITVOERING</span><h3>Villarenovatie in Hilversum</h3><p>Bouwkundige werkzaamheden, installaties, materialen en afwerking in één omvangrijk renovatieproject.</p><a class="line-link" href="#contact">Bespreek uw project</a></div></article></div></section>
+<section id="projecten"><div class="wrap"><div class="sectionhead"><div><div class="eyebrow">PROJECTEN</div><h2>Onze projecten</h2></div></div><p class="project-intro">Bekijk de voortgang van onze villarenovatie in Hilversum.</p><article class="project-feature"><div class="project-feature-media"><img loading="lazy" decoding="async" src="assets/images/projects/hilversum/villa-team.webp" width="900" height="1600" alt="Het team voor de villa"></div><div class="project-feature-copy"><span class="eyebrow">IN UITVOERING</span><h3>Renovatie van een villa uit 1896 in Hilversum</h3><p>Het team van Bouwexpert NL renoveert een historische villa met een oppervlakte van 450 m². We vernieuwen de woning van kelder tot zolder, maken haar geschikt voor het gezinsleven en behouden haar architectonische karakter.</p><button type="button" class="btn" id="hilversum-open" aria-haspopup="dialog" aria-controls="hilversum-project" aria-expanded="false">Bekijk het project <span aria-hidden="true">↗</span></button></div></article></div></section>
+<dialog class="project-dialog" id="hilversum-project" aria-labelledby="hilversum-title"><div class="project-dialog-bar"><span class="project-dialog-brand">BOUWEXPERT NL / PROJECTEN</span><button type="button" class="project-close" id="hilversum-close" aria-label="Project sluiten">×</button></div><div class="project-dialog-layout"><article class="project-story"><span class="eyebrow">Hilversum · IN UITVOERING</span><h2 id="hilversum-title">Complete renovatie van een villa uit 1896 in Hilversum</h2><div class="project-story-facts"><div class="project-story-fact"><strong>1896</strong><small>BOUWJAAR</small></div><div class="project-story-fact"><strong>450 m²</strong><small>OPPERVLAKTE</small></div></div><p>Het team van Bouwexpert NL renoveert een historische villa met een oppervlakte van 450 m². We vernieuwen de woning van kelder tot zolder, maken haar geschikt voor het gezinsleven en behouden haar architectonische karakter.</p>
+<p>We verzorgen de renovatie van A tot Z: van sloopwerk en het versterken van openingen in dragende muren tot de aanleg van technische installaties en de eindafwerking. We isoleren de woning van binnenuit, vernieuwen de elektra, waterleidingen en riolering en installeren watergedragen vloerverwarming en kanaalairconditioning met weggewerkte luchtkanalen.</p>
+<p>We realiseren vijf badkamers, een apart toilet en een wasplaats voor de hond. Op zolder creëren we een biljartkamer met kitchenette en zithoek, waarbij de historische balken zichtbaar blijven.</p>
+<p>Het project wordt uitgevoerd in samenwerking met <a href="https://kranghanddesign.com/" target="_blank" rel="noopener noreferrer">Kranghand Design</a>. Samen stemmen we vooraf de plaats van verlichting en ventilatie, de afmetingen van nissen en de aansluitingen van ingebouwd meubilair op wanden en plafonds af.</p></article><div class="project-gallery"><button type="button" class="project-photo" aria-label="Het team voor de villa" aria-haspopup="dialog" aria-controls="hilversum-lightbox"><img loading="lazy" decoding="async" src="assets/images/projects/hilversum/villa-team.webp" width="900" height="1600" alt="Het team voor de villa"></button>
+<button type="button" class="project-photo" aria-label="Renovatie van het interieur" aria-haspopup="dialog" aria-controls="hilversum-lightbox"><img loading="lazy" decoding="async" src="assets/images/projects/hilversum/interior-renovation.webp" width="1400" height="1050" alt="Renovatie van het interieur"></button>
+<button type="button" class="project-photo" aria-label="Sloopwerk aan het plafond" aria-haspopup="dialog" aria-controls="hilversum-lightbox"><img loading="lazy" decoding="async" src="assets/images/projects/hilversum/ceiling-demolition.webp" width="1200" height="1600" alt="Sloopwerk aan het plafond"></button>
+<button type="button" class="project-photo" aria-label="Bouwkundige werkzaamheden en tijdelijke stempels" aria-haspopup="dialog" aria-controls="hilversum-lightbox"><img loading="lazy" decoding="async" src="assets/images/projects/hilversum/structural-works.webp" width="1200" height="1600" alt="Bouwkundige werkzaamheden en tijdelijke stempels"></button>
+<button type="button" class="project-photo" aria-label="Plafonds en installaties" aria-haspopup="dialog" aria-controls="hilversum-lightbox"><img loading="lazy" decoding="async" src="assets/images/projects/hilversum/ceilings-installations.webp" width="900" height="1600" alt="Plafonds en installaties"></button>
+<button type="button" class="project-photo" aria-label="Bakstenen muren en trap" aria-haspopup="dialog" aria-controls="hilversum-lightbox"><img loading="lazy" decoding="async" src="assets/images/projects/hilversum/brick-staircase.webp" width="1200" height="1600" alt="Bakstenen muren en trap"></button></div></div></dialog>
+<dialog class="project-lightbox" id="hilversum-lightbox" aria-label="sluiten"><button type="button" class="project-close" id="hilversum-photo-close" aria-label="Foto sluiten">×</button><img id="hilversum-large-photo" alt=""></dialog>
 <section class="materials-section behind-work" id="materialen"><div class="wrap"><div class="eyebrow">MATERIALEN &amp; ADVIES</div><h2>Materialen en hulp bij het kiezen</h2><p>Wij kunnen zowel bouwmaterialen als afwerkingsmaterialen verzorgen en helpen bij het bestellen van elektra, deuren, vloeren, tegels en verf. Ontwerper Nadia Kranghand, met wie wij samenwerken, helpt u bij het kiezen van materialen en kleuren die bij elkaar én bij uw woning passen.</p><div class="designer-actions"><a class="btn btn-ghost" href="https://www.kranghanddesign.com/" target="_blank" rel="noopener noreferrer">Website <span aria-hidden="true">↗</span></a><a class="btn btn-ghost" href="https://www.instagram.com/kranghand.design/" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a></div></div></section>
 <section class="process" id="werkwijze"><div class="wrap"><div class="process-head"><div class="process-head-copy"><div class="eyebrow">VAN VOORBEREIDING TOT OPLEVERING</div><h2>Zo werken wij:</h2><p>Elke renovatie begint met een helder beeld van uw wensen. We stemmen de werkzaamheden, planning en materialen af, coördineren de uitvoering en controleren de afwerking vóór de oplevering.</p></div><div class="process-head-actions"><a class="btn" href="#contact">Neem contact op <span aria-hidden="true">↗</span></a></div></div><div class="steps"><div class="step"><div class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v12H9l-5 4V4ZM8 9h8M8 12h5"/></svg><span>01</span></div><h3>Kennismaking</h3><p>We bespreken uw woning, wensen en de werkzaamheden.</p></div><div class="step"><div class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="18" rx="2"/><path d="M9 4V2h6v2M9 11h6M9 15h6M9 19h4"/></svg><span>02</span></div><h3>Offerte &amp; planning</h3><p>We stemmen de offerte, planning en materialen af.</p></div><div class="step"><div class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 4 6 6-3 3-6-6M11 7l-8 8 6 6 8-8M15 5l3-3 4 4-3 3"/></svg><span>03</span></div><h3>Uitvoering</h3><p>We organiseren bestellingen en voeren de renovatie uit.</p></div><div class="step"><div class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m7 12 3 3 7-7"/></svg><span>04</span></div><h3>Kwaliteitscontrole</h3><p>We controleren de details en de kwaliteit van de afwerking.</p></div><div class="step"><div class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21h16M7 21V3h10v18M13 12h1"/></svg><span>05</span></div><h3>Oplevering</h3><p>We leveren het project op.</p></div></div></div></section>
 <section class="designer-block" id="samenwerking"><div class="wrap split"><figure class="portrait"><img loading="lazy" src="https://kranghanddesign.com/assets/images/nadia120.webp" alt="Nadia Kranghand · Kranghand Design"><figcaption>Nadia Kranghand · Kranghand Design</figcaption></figure><div class="text"><div class="eyebrow">SAMENWERKING MET EEN ONTWERPER</div><h2>Uitvoering van uw ontwerp</h2><p>Wij kunnen het ontwerp van uw eigen interieurontwerper realiseren. Heeft u nog geen ontwerper? Dan kunnen wij u in contact brengen met Nadia Kranghand van Kranghand Design.</p><div class="designer-actions"><a class="btn btn-ghost" href="https://www.kranghanddesign.com/" target="_blank" rel="noopener noreferrer">Website <span aria-hidden="true">↗</span></a><a class="btn btn-ghost" href="https://www.instagram.com/kranghand.design/" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a></div></div></div></section>
@@ -1013,6 +1088,54 @@
         });
       }
 
+
+
+      // Project presentation: native dialogs, focus restoration and a nested photo viewer.
+      const projectDialog = document.getElementById('hilversum-project');
+      const projectOpen = document.getElementById('hilversum-open');
+      const projectClose = document.getElementById('hilversum-close');
+      const projectLightbox = document.getElementById('hilversum-lightbox');
+      const projectPhotoClose = document.getElementById('hilversum-photo-close');
+      const projectLargePhoto = document.getElementById('hilversum-large-photo');
+      if (projectDialog && projectOpen && projectClose && projectLightbox && projectPhotoClose && projectLargePhoto) {
+        let selectedPhoto = null;
+        projectOpen.addEventListener('click', () => {
+          if (projectDialog.open) return;
+          projectDialog.showModal();
+          document.documentElement.classList.add('project-open');
+          projectOpen.setAttribute('aria-expanded','true');
+          projectDialog.scrollTop = 0;
+          projectClose.focus({preventScroll:true});
+        });
+        projectClose.addEventListener('click', () => projectDialog.close());
+        projectDialog.addEventListener('close', () => {
+          if (projectLightbox.open) projectLightbox.close();
+          document.documentElement.classList.remove('project-open');
+          projectOpen.setAttribute('aria-expanded','false');
+          projectOpen.focus({preventScroll:true});
+        });
+        projectDialog.querySelectorAll('.project-photo').forEach(button => {
+          button.addEventListener('click', () => {
+            const img = button.querySelector('img');
+            if (!img || projectLightbox.open) return;
+            selectedPhoto = button;
+            projectLargePhoto.src = img.getAttribute('src');
+            projectLargePhoto.alt = img.alt;
+            projectLightbox.showModal();
+            projectPhotoClose.focus({preventScroll:true});
+          });
+        });
+        projectPhotoClose.addEventListener('click', () => projectLightbox.close());
+        projectLightbox.addEventListener('click', event => {
+          if (event.target === projectLightbox) projectLightbox.close();
+        });
+        projectLightbox.addEventListener('close', () => {
+          projectLargePhoto.removeAttribute('src');
+          projectLargePhoto.alt = '';
+          if (projectDialog.open) selectedPhoto?.focus({preventScroll:true});
+          selectedPhoto = null;
+        });
+      }
 
       // Native range input handles dragging, touch, keyboard and screen readers.
       document.querySelectorAll('.comparison').forEach(comparison => {
