@@ -70,7 +70,7 @@
     .ba-label{position:absolute;left:14px;top:14px;background:rgba(255,255,255,.92);padding:7px 12px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:650}
 
     .process{background:#103650;color:#f4f8fa}.process .eyebrow{color:#bfd3df}.process .muted{color:#bfd3df}
-    .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:24px;margin-top:45px}.step{border-top:1px solid #506778;padding-top:20px}.step .n{font:400 32px Georgia,serif;color:#bfd3df}.step h3{font-size:17px;line-height:1.4;margin-top:15px}.step p{font-size:13px;line-height:1.75;color:#cedee7}
+    .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:24px;margin-top:45px}.step{border-top:1px solid #506778;padding-top:20px}.step h3{font-size:17px;line-height:1.4;margin-top:15px}.step p{font-size:13px;line-height:1.75;color:#cedee7}
 
     .reason-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}
     .reasons{display:grid;grid-template-columns:1fr 1fr;gap:34px 45px;margin-top:25px}.reason{border-top:1px solid var(--line);padding-top:18px}.reason h3{font-size:17px}.reason p{font-size:14px;color:var(--muted)}
@@ -141,9 +141,9 @@
 
     .mark{width:34px;height:34px;border-color:#bfd3df;background:#f4f8fa}
     .mark svg{width:19px;height:19px}
-    .step .n{display:flex;align-items:center;gap:11px;height:41px;font-family:inherit;font-size:11px;letter-spacing:.13em}
-    .step .n svg{width:33px;height:33px}
-    .step .n span{color:#bfd3df}
+    .step .n{display:flex;align-items:center;gap:13px;color:var(--soft);font-size:13px;font-weight:600;letter-spacing:.1em;font-variant-numeric:tabular-nums}
+    .step .n svg{width:44px;height:44px;flex:none}
+    .step .n span{color:var(--yellow)}
     .sketch-divider{display:flex;align-items:center;justify-content:center;gap:13px;max-width:280px;margin:0 auto;height:58px;color:#a4bdcd}
     .sketch-divider span{height:1px;background:linear-gradient(90deg,transparent,#bfd3df);width:88px}
     .sketch-divider span:last-child{transform:rotate(180deg)}
@@ -172,7 +172,7 @@
     .behind-notes p{font-size:13px;color:#506778;margin:0}
     @media(max-width:1050px){.behind-grid{grid-template-columns:1fr;gap:55px}.behind-photos{max-width:750px}.behind-existing{height:450px}.review-picture{height:175px}}
     @media(max-width:820px){.services::before,.reviews::before{opacity:.11}.behind-photos{gap:12px}.reviews-grid{grid-template-columns:1fr 1fr}}
-    @media(max-width:540px){.behind-existing{height:330px}.reviews-grid{grid-template-columns:1fr}.review-picture{height:215px}.step .n svg{width:28px;height:28px}}
+    @media(max-width:540px){.behind-existing{height:330px}.reviews-grid{grid-template-columns:1fr}.review-picture{height:215px}.step .n svg{width:38px;height:38px}}
 
     /* Contain decorative architectural sketches — they previously extended past viewport edges */
     html, body {overflow-x:clip}
