@@ -4,7 +4,11 @@ Landing page prototype for **complete interior renovation and remodeling in Leid
 
 ## Preview with GitHub Pages
 
-The demo is a standalone HTML page at [`index.html`](./index.html).
+The Dutch, English and Russian pages share `assets/site.css` and `assets/site.js`. Serve the repository root, including the images and responsive WebP files.
+
+After editing CSS or JavaScript, run `python3 tools/version-assets.py` before committing. It updates the content hashes in all three HTML files. Running it again without changes leaves the files untouched.
+
+Only the Hilversum villa has a complete case study. The two sample cards explicitly link to that case study. When replacing them, update their labels, photos and dialog targets together.
 
 To publish it through GitHub Pages:
 
