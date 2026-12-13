@@ -247,11 +247,6 @@
 .service li::marker{color:#034670}.service .n{letter-spacing:.07em}
 .quality-note{margin-top:0;padding:26px 30px;border-left:2px solid #7693a6;background:rgba(255,255,255,.65)}.quality-note p{margin:0;max-width:90ch;color:#314f63}
 .about-note{padding:42px;background:#eef4f7;position:relative;min-height:310px;display:flex;flex-direction:column;justify-content:center;overflow:hidden}.about-note .eyebrow,.about-note h3,.about-note p{position:relative;z-index:1}.about-note h3{font:400 clamp(28px,3vw,44px)/1.14 Georgia,serif}.about-note svg{position:absolute;right:-15px;bottom:-25px;width:200px;height:200px;color:#7693a6;opacity:.17}
-.project-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:#eef4f7;min-height:330px;align-items:stretch}
-.project-blank{background:linear-gradient(135deg,#e3edf3,#eef4f7);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:36px;text-align:center;color:#506778}
-.project-blank svg{height:74px;width:74px;color:#7693a6;stroke-width:.65}.project-blank p{font-size:13px;margin:0;max-width:29ch}
-.project-feature-copy{padding:clamp(26px,4vw,62px);align-self:center}.project-feature-copy h3{font:400 clamp(27px,3vw,43px)/1.15 Georgia,serif}
-.project-intro{margin:0 0 30px;color:#314f63}.project-feature-copy .eyebrow{display:block;margin-bottom:13px}
 .materials-section{background:#eef4f7}.materials-section a,.designer-block a{color:inherit;text-underline-offset:4px}
 .materials-section .wrap{max-width:850px}.materials-section p{max-width:75ch;margin-bottom:0}
 .designer-block .portrait{margin:0;position:relative;min-width:0;aspect-ratio:4/5;max-height:520px;background:#072a42;overflow:hidden}.designer-block .portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}.designer-block figcaption{position:absolute;bottom:15px;left:15px;padding:6px 10px;color:white;background:#072a42b8;font-size:11px}
@@ -272,7 +267,7 @@
 @media(min-width:1101px) and (max-height:820px){.hero{min-height:calc(100svh - 84px - 69px)}.hero-copy h1{font-size:clamp(32px,3.1vw,49px)}.hero-copy .lead{font-size:15px;line-height:1.5}}
 @media(min-width:1101px) and (max-height:640px){.hero{min-height:490px}}
 @media(max-width:1250px){.navlinks{gap:12px}.navlinks a{font-size:11px}}
-@media(max-width:1000px){.navlinks{display:none}.designer-block .split,.contact-grid{grid-template-columns:1fr}.designer-block .portrait{max-width:480px}.project-feature{grid-template-columns:1fr}.project-blank{min-height:220px}}
+@media(max-width:1000px){.navlinks{display:none}.designer-block .split,.contact-grid{grid-template-columns:1fr}.designer-block .portrait{max-width:480px}}
 @media(max-width:540px){.brand .brand-copy{font-size:13px}.brand .brand-copy small{display:none}.nav{gap:7px}.language-switch{gap:3px}.nav .btn{padding:8px;font-size:9px;letter-spacing:0;white-space:normal;max-width:112px}.hero-copy h1{font-size:clamp(36px,8vw,48px)}.hero-copy .lead{font-size:16px}.hero-img{min-height:320px;height:42vh}.service{min-height:0}.foot-grid{grid-template-columns:1fr}.about-note{padding:28px}.quality-note{padding:20px}.reference-credit{max-width:calc(100% - 135px);font-size:9px}}
 
     /* December design refinement: readable controls, architectural hero edge and photography. */
@@ -444,12 +439,8 @@
       .quality-note--dark .quality-note-content{padding:24px 28px 36px}
     }
 
-    /* Project photograph and final section spacing. */
-    .project-feature-media{position:relative;min-height:330px;overflow:hidden;background:#cedee7}
-    .project-feature-media img{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;object-position:center}
+    /* FAQ introduction. */
     .faq-intro{margin:0 0 22px;max-width:42ch;color:#314f63;font-size:16px;line-height:1.7}
-    @media(max-width:1000px){.project-feature-media{min-height:260px;aspect-ratio:16/10}}
-    @media(max-width:540px){.project-feature-media{min-height:220px;aspect-ratio:4/3}}
 
     /* Compact single-line mobile header and accessible right-side navigation drawer. */
     .mobile-menu-toggle{display:none;align-items:center;justify-content:center;flex:0 0 44px;width:44px;height:44px;border:1px solid #cedee7;border-radius:0;background:transparent;color:var(--ink);padding:0;cursor:pointer}
@@ -575,12 +566,39 @@
       .contact-dark .contact-form .form-actions .btn{width:100%}
     }
 
-    /* Hilversum project: approved editorial layout, local WebP images and full-screen dialogs. */
-    #projecten .project-feature{min-height:440px}
-    #projecten .project-feature-media{min-height:420px}
-    #projecten .project-feature-media img{object-position:50% 68%}
-    #projecten .project-feature-copy p{color:#314f63}
-    #projecten .project-feature-copy .btn{margin-top:8px;padding:13px 24px;gap:18px;letter-spacing:normal}
+/* Portfolio */
+.portfolio-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
+.portfolio-card{display:flex;flex-direction:column;min-width:0;background:var(--soft);border:1px solid var(--line)}
+.portfolio-media{position:relative;overflow:hidden;aspect-ratio:4/3;background:var(--line)}
+.portfolio-media img{width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+.portfolio-card:first-child img{object-position:50% 73%}
+.portfolio-status{position:absolute;left:16px;top:16px;padding:6px 12px;background:var(--deep);color:white;font-size:11px;line-height:1.5;letter-spacing:.12em;font-weight:700;text-transform:uppercase}
+.portfolio-card:first-child .portfolio-status{background:var(--yellow);color:var(--deep)}
+.portfolio-copy{display:flex;flex-direction:column;flex:1;padding:clamp(18px,2vw,28px);align-items:flex-start}
+.portfolio-copy h3{font:400 clamp(25px,2.05vw,32px)/1.14 Georgia,serif;letter-spacing:-.025em;margin:0 0 14px;text-wrap:balance}
+.portfolio-copy p{color:#314f63;font-size:16px;line-height:1.6;margin:0 0 24px}
+.portfolio-copy .btn{margin-top:auto;text-align:left;white-space:normal;letter-spacing:normal;font-size:14px;padding:12px 16px}
+.portfolio-copy .btn:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+@media(min-width:701px) and (max-width:1000px){
+  .portfolio-grid{grid-template-columns:1fr}
+  .portfolio-card{display:grid;grid-template-columns:40% 1fr}
+  .portfolio-media{aspect-ratio:auto;min-height:245px}
+  .portfolio-media img{position:absolute;inset:0}
+}
+@media(max-width:700px){
+  .portfolio-grid{grid-template-columns:1fr;gap:24px}
+}
+img.is-loading{background:linear-gradient(105deg,#dce8ee 32%,#f4f8fa 48%,#dce8ee 64%) 100% 0/300% 100%;animation:image-shimmer 1.6s linear infinite}
+@keyframes image-shimmer{to{background-position:0 0}}
+@media(prefers-reduced-motion:reduce){
+  img.is-loading{animation:none}
+  .portfolio-media img{transition:none}
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  .portfolio-card:hover .portfolio-media img{transform:scale(1.035)}
+}
+
+    /* Hilversum project dialog and gallery */
     .project-dialog,.project-lightbox{position:fixed;inset:0;box-sizing:border-box;border:0;padding:0;margin:0;width:100%;height:100%;height:100dvh;max-width:none;max-height:none}
     .project-dialog:not([open]),.project-lightbox:not([open]){display:none}
     .project-dialog{color:var(--ink);background:var(--soft);overflow:auto;overscroll-behavior:contain}
@@ -620,15 +638,11 @@
     .project-lightbox::backdrop{background:#000}
     .project-dialog button:focus-visible,.project-dialog a:focus-visible,.project-lightbox button:focus-visible{outline:2px solid #034670;outline-offset:3px}
     html.project-open,html.project-open body{overflow:hidden}
-    @media(max-width:1000px){#projecten .project-feature-media{min-height:0;aspect-ratio:16/10}}
     @media(max-width:900px){
       .project-dialog-layout{width:calc(100% - 48px);grid-template-columns:1fr;gap:26px;padding-top:30px}
       .project-story,.project-gallery{max-width:720px}
     }
     @media(max-width:600px){
-      #projecten .project-feature-media{aspect-ratio:4/3}
-      #projecten .project-feature-copy{padding:24px}
-      #projecten .project-feature-copy h3{font-size:30px}
       .project-dialog-bar{height:64px}
       .project-dialog-brand{font-size:12px}
       .project-dialog-layout{width:calc(100% - 36px);padding-top:24px;gap:16px}
