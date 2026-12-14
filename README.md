@@ -8,7 +8,7 @@ The Dutch, English and Russian pages share `assets/site.css` and `assets/site.js
 
 After editing CSS or JavaScript, run `python3 tools/version-assets.py` before committing. It updates the content hashes in all three HTML files. Running it again without changes leaves the files untouched.
 
-Only the Hilversum villa has a complete case study. The two sample cards explicitly link to that case study. When replacing them, update their labels, photos and dialog targets together.
+Hilversum and Ouderkerk aan de Amstel have independent project dialogs. The bathroom card still links to the Hilversum villa. Each dialog uses its own photo viewer, linked via aria-controls.
 
 To publish it through GitHub Pages:
 

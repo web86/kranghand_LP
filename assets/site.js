@@ -103,13 +103,15 @@
 
 
   // Project presentation: native dialogs, focus restoration and a nested photo viewer.
-  const projectDialog = document.getElementById('hilversum-project');
-  const projectButtons = document.querySelectorAll('[aria-controls="hilversum-project"]');
-  const projectClose = document.getElementById('hilversum-close');
-  const projectLightbox = document.getElementById('hilversum-lightbox');
-  const projectPhotoClose = document.getElementById('hilversum-photo-close');
-  const projectLargePhoto = document.getElementById('hilversum-large-photo');
-  if (projectDialog && projectButtons.length && projectClose && projectLightbox && projectPhotoClose && projectLargePhoto) {
+  document.querySelectorAll('.project-dialog').forEach(projectDialog => {
+    const projectButtons = document.querySelectorAll(`[aria-controls="${projectDialog.id}"]`);
+    const projectClose = projectDialog.querySelector('.project-close');
+    const lightboxId = projectDialog.querySelector('.project-photo')?.getAttribute('aria-controls');
+    const projectLightbox = document.getElementById(lightboxId);
+    const projectPhotoClose = projectLightbox?.querySelector('.project-close');
+    const projectLargePhoto = projectLightbox?.querySelector('img');
+    if (!projectButtons.length || !projectClose || !projectPhotoClose || !projectLargePhoto) return;
+
     let selectedPhoto = null;
     let opener;
     projectButtons.forEach(button => button.addEventListener('click', () => {
@@ -151,7 +153,7 @@
       if (projectDialog.open) selectedPhoto?.focus({preventScroll:true});
       selectedPhoto = null;
     });
-  }
+  });
 
   // Native range input handles dragging, touch, keyboard and screen readers.
   document.querySelectorAll('.comparison').forEach(comparison => {
