@@ -165,9 +165,9 @@
 
 
   // Static preview only: don't collect or transmit data from the staging form.
-  document.getElementById('demo-contact-form')?.addEventListener('submit', event => {
+  document.getElementById('contact-form')?.addEventListener('submit', event => {
     event.preventDefault();
-    const note = document.getElementById('demo-form-notice');
+    const note = document.getElementById('contact-error');
     if (note) {
       note.hidden = false;
       note.scrollIntoView({behavior: reduceMotion ? 'auto' : 'smooth', block: 'nearest'});
