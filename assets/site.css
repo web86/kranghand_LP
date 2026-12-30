@@ -675,9 +675,8 @@ img.is-loading{
     .project-photo:nth-child(n+4){grid-column:span 2;aspect-ratio:3/4}
     .villa-gallery .project-photo:nth-child(n){grid-column:span 3;grid-row:auto;aspect-ratio:3/2}
     .villa-gallery .project-photo:first-child{grid-column:1/-1;aspect-ratio:1484/983}
-    .villa-gallery .project-photo:nth-child(n+6){aspect-ratio:3/4}
-    .villa-gallery .project-photo:nth-child(6){grid-column:span 2}
-    .villa-gallery .project-photo:nth-child(7){grid-column:span 4;aspect-ratio:auto}
+    .villa-gallery .project-photo:is(:nth-child(2),:nth-child(3)){aspect-ratio:16/9}
+    .villa-gallery .project-photo:is(:nth-child(8),:nth-child(9),:nth-child(n+12)){aspect-ratio:3/4}
     /* Attic project: full-width bedroom, four interior views, three vertical details. */
     .attic-gallery .project-photo:nth-child(n){grid-column:span 3;grid-row:auto;aspect-ratio:3/2}
     .attic-gallery .project-photo:first-child{grid-column:1/-1}
