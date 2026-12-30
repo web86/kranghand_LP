@@ -1,15 +1,26 @@
 (() => {
   'use strict';
+  const pending = new WeakMap();
   function trackImage(img) {
-    if (img.complete) return;
-    const finish = () => {
-      img.classList.remove('is-loading');
-      img.removeEventListener('load', finish);
-      img.removeEventListener('error', finish);
-    };
-    img.addEventListener('load', finish);
-    img.addEventListener('error', finish);
+    const token = {};
+    pending.set(img, token);
     img.classList.add('is-loading');
+    const finish = () => {
+      if (pending.get(img) !== token) return;
+      pending.delete(img);
+      img.classList.remove('is-loading');
+    };
+    const reveal = () => {
+      img.removeEventListener('load', reveal);
+      img.removeEventListener('error', reveal);
+      if (img.naturalWidth && img.decode) img.decode().then(finish, finish);
+      else finish();
+    };
+    if (img.complete) reveal();
+    else {
+      img.addEventListener('load', reveal);
+      img.addEventListener('error', reveal);
+    }
   }
   document.querySelectorAll('img[src]:not(.brand img)').forEach(trackImage);
 
@@ -147,6 +158,7 @@
       if (event.target === projectLightbox) projectLightbox.close();
     });
     projectLightbox.addEventListener('close', () => {
+      pending.delete(projectLargePhoto);
       projectLargePhoto.classList.remove('is-loading');
       projectLargePhoto.removeAttribute('src');
       projectLargePhoto.alt = '';
