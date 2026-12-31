@@ -132,6 +132,7 @@
       document.documentElement.classList.add('project-open');
       opener?.setAttribute('aria-expanded','true');
       projectDialog.scrollTop = 0;
+      projectDialog.querySelector('.project-story').scrollTop = 0;
       projectClose.focus({preventScroll:true});
     }));
     projectClose.addEventListener('click', () => projectDialog.close());
